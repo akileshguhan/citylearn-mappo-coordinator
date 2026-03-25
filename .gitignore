@@ -1,0 +1,17 @@
+# Environments
+.env
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Model Checkpoints (Upload these to GitHub Releases instead)
+mappo_checkpoints/
+mappo_coord_checkpoints/
+*.pt
+*.zip
+
+# CityLearn caches
+.cache/
